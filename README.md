@@ -1,2 +1,3 @@
 # hello_word
 This repository is for practicing the GitHub Flow.
+print("hello word")
